@@ -7,8 +7,9 @@ This project focuses on the design, implementation, and security of a simulated 
 The purpose of this project is to strengthen my practical networking, IT infrastructure, cybersecurity, and troubleshooting skills while applying concepts covered in the CompTIA Network+ certification.
 
 ## Network Topology
+![Enterprise Network Topology](screenshots/01-topology/initial-topology.PNG)
 
-## Technologies Used
+## Technologies and Protocols
 
 - Cisco Packet Tracer
 - Cisco IOS
@@ -32,7 +33,7 @@ The purpose of this project is to strengthen my practical networking, IT infrast
 | 40 | Sales | 192.168.10.0/26 |
 | 50 | Guest | 192.168.10.64/26 |
 | 60 | Servers | 192.168.10.208/28 |
-| 99 | Management | TBD |
+| 99 | Management | 192.168.10.224/28 |
 
 ## Project Objectives
 
@@ -46,10 +47,8 @@ The purpose of this project is to strengthen my practical networking, IT infrast
 
 ## Documentation
 
-- [Network Design](docs/01-network-design.md)
-- [IP Addressing and VLSM](docs/02-ip-addressing.md)
-- [Initial Device Configuration](docs/03-device-configuration.md)
-- [Command Reference](docs/command-reference.md)
+- [IP Addressing and VLSM](documentation/ip-addressing-plan.md)
+- [Command Reference](documentation/command-reference.md)
 
 ## Project Status
 

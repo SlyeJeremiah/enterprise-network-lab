@@ -1,0 +1,21 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+
+# Sensitive information
+.env
+.env.*
+*.pem
+*.key
+
+# Local working files
+private/
