@@ -2,32 +2,70 @@
 
 ## Project Overview
 
-The purpose of this project is to design, implement, and secure a simulated enterprise network using Cisco Packet Tracer. The network is designed to support multiple departments, internal servers, and guest devices while maintaining network segmentation and controlled access to company resources.
+This project focuses on the design, implementation, and security of a simulated enterprise network using Cisco Packet Tracer. The network is designed to support multiple departments while providing logical network segmentation, centralized network services, controlled communication between departments, and secure network device management.
 
-## Project Objectives
+The purpose of this project is to strengthen my practical networking, IT infrastructure, cybersecurity, and troubleshooting skills while applying concepts covered in the CompTIA Network+ certification.
 
-- Design a hierarchical network topology.
-- Develop an IP addressing scheme using VLSM.
-- Configure VLANs, trunking, and inter-VLAN routing.
-- Implement DHCP and DNS services.
-- Restrict unauthorized network access using ACLs.
-- Secure network devices through SSH and switch hardening.
-- Perform network troubleshooting and document the results.
+## Network Topology
 
 ## Technologies Used
 
 - Cisco Packet Tracer
 - Cisco IOS
-- Cisco 2911 Routers
-- Cisco 2960 Switches
-- IPv4
-- VLANs
-- IEEE 802.1Q
-- DHCP
+- IPv4 and VLSM
+- VLANs and IEEE 802.1Q
+- Inter-VLAN Routing
+- DHCP and DHCP Relay
 - DNS
-- ACLs
+- Access Control Lists (ACLs)
+- Network Address Translation (NAT)
 - SSH
+- Git and GitHub
+
+## Network Segmentation
+
+| VLAN | Department | Subnet |
+|---|---|---|
+| 10 | IT | 192.168.10.192/28 |
+| 20 | HR | 192.168.10.160/27 |
+| 30 | Finance | 192.168.10.128/27 |
+| 40 | Sales | 192.168.10.0/26 |
+| 50 | Guest | 192.168.10.64/26 |
+| 60 | Servers | 192.168.10.208/28 |
+| 99 | Management | TBD |
+
+## Project Objectives
+
+- Design a scalable IPv4 addressing scheme using VLSM.
+- Implement network segmentation using VLANs.
+- Configure inter-VLAN routing and centralized network services.
+- Restrict unauthorized network communication using ACLs.
+- Implement secure network device management.
+- Verify network functionality through connectivity testing and packet analysis.
+- Document configuration procedures and troubleshooting methodologies.
+
+## Documentation
+
+- [Network Design](docs/01-network-design.md)
+- [IP Addressing and VLSM](docs/02-ip-addressing.md)
+- [Initial Device Configuration](docs/03-device-configuration.md)
+- [Command Reference](docs/command-reference.md)
 
 ## Project Status
 
-In Progress — Network design and physical topology.
+- [x] Network requirements and physical topology
+- [x] IPv4 addressing and VLSM
+- [x] Initial Cisco IOS configuration and final verification
+- [ ] VLANs and access ports
+- [ ] Trunking and inter-VLAN routing
+- [ ] DHCP and DNS
+- [ ] ACLs and network segmentation
+- [ ] Network hardening
+- [ ] Testing and troubleshooting
+- [ ] Final documentation
+
+## Author
+
+Jeremiah Registre
+
+B.S. in Computer Science — University of Central Florida
