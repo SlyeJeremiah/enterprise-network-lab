@@ -23,6 +23,16 @@
 | `show interfaces description`	| View interface descriptions |
 | `copy running-config startup-config` | Save active configuration |
 | `do show ...`	| Run diagnostic commands from configuration mode |
+| `vlan 10` | Create or select VLAN 10 |
+| `name IT` | Name the selected VLAN |
+| `interface range fa0/1 - 2` | Configure multiple interfaces |
+| `switchport mode access` | Set static access mode |
+| `switchport access vlan 10` |	Assign an access VLAN |
+| `show vlan brief` | Verify VLAN membership |
+| `show interfaces fa0/1 switchport` | Inspect switchport configuration |
+| `show mac address-table` | Inspect learned MAC addresses |
+| `arp -a` | Display host ARP cache |
+| `show running-config \| include description` | Filter configuration output |
 
 ## Command Discovery
 

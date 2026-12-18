@@ -1,0 +1,110 @@
+SW3-ACCESS#show running-config
+Building configuration...
+
+Current configuration : 1600 bytes
+!
+version 15.0
+no service timestamps log datetime msec
+no service timestamps debug datetime msec
+no service password-encryption
+!
+hostname SW3-ACCESS
+!
+!
+!
+no ip domain-lookup
+!
+!
+!
+spanning-tree mode pvst
+spanning-tree extend system-id
+!
+interface FastEthernet0/1
+ description SALES-PC1 link
+ switchport access vlan 40
+ switchport mode access
+!
+interface FastEthernet0/2
+ description SALES-PC2 link
+ switchport access vlan 40
+ switchport mode access
+!
+interface FastEthernet0/3
+ description GUEST-PC1 link
+ switchport access vlan 50
+ switchport mode access
+!
+interface FastEthernet0/4
+ description GUEST-PC2 link
+ switchport access vlan 50
+ switchport mode access
+!
+interface FastEthernet0/5
+ description DHCP-SRV link
+ switchport access vlan 60
+ switchport mode access
+!
+interface FastEthernet0/6
+ description DNS-SRV link
+ switchport access vlan 60
+ switchport mode access
+!
+interface FastEthernet0/7
+!
+interface FastEthernet0/8
+!
+interface FastEthernet0/9
+!
+interface FastEthernet0/10
+!
+interface FastEthernet0/11
+!
+interface FastEthernet0/12
+!
+interface FastEthernet0/13
+!
+interface FastEthernet0/14
+!
+interface FastEthernet0/15
+!
+interface FastEthernet0/16
+!
+interface FastEthernet0/17
+!
+interface FastEthernet0/18
+!
+interface FastEthernet0/19
+!
+interface FastEthernet0/20
+!
+interface FastEthernet0/21
+!
+interface FastEthernet0/22
+!
+interface FastEthernet0/23
+!
+interface FastEthernet0/24
+!
+interface GigabitEthernet0/1
+ description Core uplink
+!
+interface GigabitEthernet0/2
+!
+interface Vlan1
+ no ip address
+ shutdown
+!
+!
+!
+!
+line con 0
+!
+line vty 0 4
+ login
+line vty 5 15
+ login
+!
+!
+!
+!
+end
