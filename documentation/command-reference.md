@@ -33,6 +33,14 @@
 | `show mac address-table` | Inspect learned MAC addresses |
 | `arp -a` | Display host ARP cache |
 | `show running-config \| include description` | Filter configuration output |
+| `show interfaces status` | Verify physical connections |
+| `show interfaces trunk` | Display operational trunk ports |
+| `show interfaces ... switchport` | Examine administrative and operational switchport modes |
+| `show cdp neighbors` | Discover directly connected Cisco devices |
+| `interface gi0/0.10` | Creates or selects a logical subinterface (in this case subinterface gig 0/0.10) |
+| `encapsulation dot1Q 10` | Associates the subinterface with VLAN 10 |
+| `ip address`| Assigns the default gateway address |
+| `ip default-gateway ...` | Allows the Layer 2 switch's management traffic to reach devices outside its local subnet |
 
 ## Command Discovery
 

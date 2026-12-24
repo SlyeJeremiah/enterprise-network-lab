@@ -49,13 +49,14 @@ The purpose of this project is to strengthen my practical networking, IT infrast
 
 - [IP Addressing and VLSM](documentation/ip-addressing-plan.md)
 - [Command Reference](documentation/command-reference.md)
+- [VLAN Configuration](documentation/vlan-configuration.md)
 
 ## Project Status
 
 - [x] Network requirements and physical topology
 - [x] IPv4 addressing and VLSM
 - [x] Initial Cisco IOS configuration and final verification
-- [ ] VLANs and access ports
+- [x] VLANs and access ports
 - [ ] Trunking and inter-VLAN routing
 - [ ] DHCP and DNS
 - [ ] ACLs and network segmentation
