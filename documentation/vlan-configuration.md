@@ -80,7 +80,16 @@ To assign ports to a particular VLAN, select an interface or interface range wit
 VLANs provide Layer 2 segmentation, but once inter-VLAN routing is enabled, additional access controls will be necessary to enforce security policies between departments.
 
 ## Screenshots
-![SW2 VLAN Configuration](../screenshots\03-device-configuration/sw2-after-vlan-configuration.PNG)
 
-![IT-PC1 Connectivity Testing](../screenshots/09-testing/it-pc1-connectivity-testing.PNG)
+### Before VLAN Configuration
+
+![SW2 Before VLAN Configuration](../screenshots/04-vlans/sw2-before-vlan-configuration.png)
+
+### After VLAN Configuration
+
+![SW2 After VLAN Configuration](../screenshots/04-vlans/sw2-after-vlan-configuration.png)
+
+### Connectivity Testing
+
+![IT-PC1 Connectivity Testing](../screenshots/04-vlans/it-pc1-connectivity-testing.png)
 

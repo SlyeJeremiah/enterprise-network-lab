@@ -1,7 +1,7 @@
 SW1-CORE#show running-config
 Building configuration...
 
-Current configuration : 1201 bytes
+Current configuration : 1540 bytes
 !
 version 15.0
 no service timestamps log datetime msec
@@ -21,9 +21,13 @@ spanning-tree extend system-id
 !
 interface FastEthernet0/1
  description Uplink to SW2-ACCESS
+ switchport trunk allowed vlan 10,20,30,99
+ switchport mode trunk
 !
 interface FastEthernet0/2
  description Uplink to SW3-ACCESS
+ switchport trunk allowed vlan 40,50,60,99
+ switchport mode trunk
 !
 interface FastEthernet0/3
 !
@@ -71,12 +75,20 @@ interface FastEthernet0/24
 !
 interface GigabitEthernet0/1
  description Uplink to R1-EDGE
+ switchport trunk allowed vlan 10,20,30,40,50,60,99
+ switchport mode trunk
 !
 interface GigabitEthernet0/2
 !
 interface Vlan1
  no ip address
  shutdown
+!
+interface Vlan99
+ description Management Interface
+ ip address 192.168.10.226 255.255.255.240
+!
+ip default-gateway 192.168.10.225
 !
 !
 !
